@@ -1,0 +1,142 @@
+# 📚 BookSphere - AI Driven Reading Companion
+
+## Project Description
+
+BookSphere is an AI Driven Reading Companion designed to help readers manage their books, track reading progress, and receive intelligent book recommendations based on their interests.
+
+The application allows users to add books, select genres, monitor reading progress, view their reading collection, and receive AI-based recommendations. The project provides a simple and interactive reading experience using modern web technologies.
+
+---
+
+## Features
+
+✅ Add Books
+
+✅ Select Book Genre
+
+✅ Track Reading Progress
+
+✅ AI-Based Book Recommendations
+
+✅ Delete Books
+
+✅ User-Friendly Interface
+
+✅ Local Storage Support
+
+✅ Reading Dashboard
+
+---
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Browser Local Storage
+- Visual Studio Code
+- GitHub
+
+---
+
+## Project Structure
+
+BookSphere/
+
+├── index.html
+
+├── style.css
+
+├── script.js
+
+└── README.md
+
+---
+
+## How to Run the Project
+
+1. Download or Clone the Repository.
+
+2. Open the Project Folder in Visual Studio Code.
+
+3. Install the Live Server Extension.
+
+4. Open `index.html`.
+
+5. Right Click and Select **Open with Live Server**.
+
+6. The application will open in your browser.
+
+---
+
+## Working Process
+
+1. Enter the Book Name.
+2. Select the Book Genre.
+3. Enter Reading Progress Percentage.
+4. Click on the **Add Book** Button.
+5. The Book will be stored in Local Storage.
+6. AI Recommendation will be displayed based on the selected genre.
+7. Users can delete books whenever required.
+
+---
+
+## AI Recommendation Examples
+
+### Technology
+
+- Clean Code
+- The Pragmatic Programmer
+
+### Cyber Security
+
+- Cybersecurity Essentials
+- Hacking: The Art of Exploitation
+
+### Self Development
+
+- Atomic Habits
+- Deep Work
+
+### Fiction
+
+- Harry Potter
+- The Hobbit
+
+---
+
+## Project Objectives
+
+- Encourage Reading Habits
+- Help Users Manage Books Digitally
+- Track Reading Progress
+- Provide Personalized Recommendations
+- Improve User Reading Experience
+
+---
+
+## Future Enhancements
+
+- User Login & Authentication
+- Cloud Database Integration
+- PDF and eBook Support
+- Advanced AI Recommendation Engine
+- Reading Analytics Dashboard
+- Reading Streak Tracking
+- Mobile Application Version
+
+---
+
+## Conclusion
+
+BookSphere is an AI Driven Reading Companion that helps readers organize their books, monitor reading progress, and discover new books through intelligent recommendations. The project demonstrates the implementation of HTML, CSS, JavaScript, and Local Storage in building an interactive reading assistant.
+
+---
+
+## Author
+
+**Bhukya Mohan Lal**
+
+Roll No: **24X01A6220**
+
+Project: **BookSphere - AI Driven Reading Companion**
